@@ -9,7 +9,7 @@
     "textureRight": "",
     "textureBack": "",
     "renderType": 2,
-    "customModelName": "pc:default",
+    "customModelName": "pc:win7",
     "rotationMode": 1,
     "enablePitch": false,
     "emissiveRendering": false,

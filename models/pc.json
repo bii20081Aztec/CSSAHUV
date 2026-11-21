@@ -1,11 +1,10 @@
 {
-	"format_version": "1.21.6",
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
 		"1": "PC",
-		"2": "D:/新建文件夹 (2)/Windows 10 x64-2025-06-17-19-01-34",
-		"particle": "D:/新建文件夹 (2)/Windows 10 x64-2025-06-17-19-01-34"
+		"2": "新建文件夹 (2)/Windows 10 x64-2025-06-17-19-01-34",
+		"particle": "新建文件夹 (2)/Windows 10 x64-2025-06-17-19-01-34"
 	},
 	"elements": [
 		{
@@ -169,6 +168,18 @@
 			}
 		}
 	],
+	"display": {
+		"firstperson_righthand": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_lefthand": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"rotation": [41, 36, 0],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	},
 	"groups": [
 		{
 			"name": "screen",
@@ -182,5 +193,6 @@
 			"color": 0,
 			"children": [11]
 		}
-	]
+	],
+	"format_version": "1.21.6"
 }

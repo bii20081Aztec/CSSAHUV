@@ -4,10 +4,12 @@ package net.xbtstudio.school.network;
 import net.xbtstudio.school.world.inventory.SchoolBellControllerGUIMenu;
 import net.xbtstudio.school.procedures.StopSoundProcedure;
 import net.xbtstudio.school.procedures.ShutdownProcedure;
+import net.xbtstudio.school.procedures.Self1Procedure;
 import net.xbtstudio.school.procedures.Self0Procedure;
-import net.xbtstudio.school.procedures.SNEAProcedure;
 import net.xbtstudio.school.procedures.RunningdrillmusicProcedure;
 import net.xbtstudio.school.procedures.RecessProcedure;
+import net.xbtstudio.school.procedures.OggtaProcedure;
+import net.xbtstudio.school.procedures.MsindProcedure;
 import net.xbtstudio.school.procedures.EyeexercisesProcedure;
 import net.xbtstudio.school.procedures.DancingYouthProcedure;
 import net.xbtstudio.school.procedures.ColorfulSunshineProcedure;
@@ -105,11 +107,19 @@ public class SchoolBellControllerGUIButtonMessage {
 		}
 		if (buttonID == 8) {
 
-			SNEAProcedure.execute(world, x, y, z, entity);
+			MsindProcedure.execute(world, x, y, z, entity);
 		}
 		if (buttonID == 9) {
 
 			Self0Procedure.execute(world, x, y, z, entity);
+		}
+		if (buttonID == 10) {
+
+			OggtaProcedure.execute(world, x, y, z, entity);
+		}
+		if (buttonID == 11) {
+
+			Self1Procedure.execute(world, x, y, z, entity);
 		}
 	}
 

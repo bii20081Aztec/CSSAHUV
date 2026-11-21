@@ -347,6 +347,8 @@ import net.xbtstudio.school.block.CafeteriakitchensinkBlock;
 import net.xbtstudio.school.block.Caasementwindows1x2Block;
 import net.xbtstudio.school.block.Caasementwindows1x22Block;
 import net.xbtstudio.school.block.CRTTVBlock;
+import net.xbtstudio.school.block.CO2SWMBlock;
+import net.xbtstudio.school.block.CO2GCBlock;
 import net.xbtstudio.school.block.BvBlock;
 import net.xbtstudio.school.block.BsaBlock;
 import net.xbtstudio.school.block.BroadcastcrewBlock;
@@ -376,6 +378,8 @@ import net.xbtstudio.school.block.Antitheftnets2x2Block;
 import net.xbtstudio.school.block.Antitheftnets2X1Block;
 import net.xbtstudio.school.block.Antitheftnets1X2Block;
 import net.xbtstudio.school.block.Antitheftnets1X1Block;
+import net.xbtstudio.school.block.AlopcBlock;
+import net.xbtstudio.school.block.Alopc2Block;
 import net.xbtstudio.school.block.AlcoholLampBlock;
 import net.xbtstudio.school.block.AeatBlock;
 import net.xbtstudio.school.block.ActiveopticalaccessdevicesBlock;
@@ -780,6 +784,10 @@ public class SchoolModBlocks {
 	public static final RegistryObject<Block> BV = REGISTRY.register("bv", () -> new BvBlock());
 	public static final RegistryObject<Block> LHOT_CA_6140L = REGISTRY.register("lhot_ca_6140l", () -> new LhotCA6140lBlock());
 	public static final RegistryObject<Block> RHOT_CA_6140L = REGISTRY.register("rhot_ca_6140l", () -> new RhotCA6140lBlock());
+	public static final RegistryObject<Block> ALOPC = REGISTRY.register("alopc", () -> new AlopcBlock());
+	public static final RegistryObject<Block> ALOPC_2 = REGISTRY.register("alopc_2", () -> new Alopc2Block());
+	public static final RegistryObject<Block> CO_2_GC = REGISTRY.register("co_2_gc", () -> new CO2GCBlock());
+	public static final RegistryObject<Block> CO_2_SWM = REGISTRY.register("co_2_swm", () -> new CO2SWMBlock());
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

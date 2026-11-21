@@ -11,7 +11,7 @@ import net.minecraft.core.BlockPos;
 
 public class ClassroomirondoorBlock extends DoorBlock {
 	public ClassroomirondoorBlock() {
-		super(BlockBehaviour.Properties.of().sound(SoundType.ANVIL).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false), BlockSetType.STONE);
+		super(BlockBehaviour.Properties.of().sound(SoundType.ANVIL).strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false).dynamicShape(), BlockSetType.STONE);
 	}
 
 	@Override

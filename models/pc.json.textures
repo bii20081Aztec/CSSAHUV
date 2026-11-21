@@ -2,38 +2,31 @@
   "mappings": {
     "default": {
       "map": {
-        "1": "pconn",
-        "2": "win7"
+        "1": "pc",
+        "2": "seewohd"
       },
       "name": "default"
     },
-    "b": {
+    "win10": {
       "map": {
         "1": "pconn",
         "2": "qscf"
       },
-      "name": "b"
+      "name": "win10"
     },
-    "d": {
-      "map": {
-        "1": "pc",
-        "2": "qaza"
-      },
-      "name": "d"
-    },
-    "c": {
-      "map": {
-        "1": "pconn",
-        "2": "pcminecraft"
-      },
-      "name": "c"
-    },
-    "e": {
+    "win8": {
       "map": {
         "1": "pconn",
         "2": "win8"
       },
-      "name": "e"
+      "name": "win8"
+    },
+    "win7": {
+      "map": {
+        "1": "pconn",
+        "2": "win7"
+      },
+      "name": "win7"
     }
   }
 }

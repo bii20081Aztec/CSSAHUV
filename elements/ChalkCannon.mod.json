@@ -43,9 +43,6 @@
       "value": "CUSTOM:ChalkCannonProjectile"
     },
     "projectileDisableAmmoCheck": false,
-    "onRangedItemUsed": {
-      "name": "ChalkRFCold"
-    },
     "isFood": false,
     "nutritionalValue": 0,
     "saturation": 0.30000001192092896,

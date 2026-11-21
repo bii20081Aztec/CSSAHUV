@@ -18,7 +18,7 @@ public class RecessProcedure {
 			return;
 		if (world instanceof ServerLevel _level)
 			_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
-					"playsound yin_yue_tai:athlete_march music @a");
+					"playsound yin_yue_tai:athlete_march master @a");
 		{
 			double _setval = 1;
 			entity.getCapability(SchoolModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {

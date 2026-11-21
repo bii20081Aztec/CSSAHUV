@@ -4,15 +4,9 @@ package net.xbtstudio.school.network;
 import net.xbtstudio.school.world.inventory.MusicselectionpageMenu;
 import net.xbtstudio.school.procedures.StopSoundProcedure;
 import net.xbtstudio.school.procedures.ShutdownProcedure;
-import net.xbtstudio.school.procedures.OpProcedure;
-import net.xbtstudio.school.procedures.Oggta7Procedure;
-import net.xbtstudio.school.procedures.Oggta5Procedure;
-import net.xbtstudio.school.procedures.Oggta4Procedure;
 import net.xbtstudio.school.procedures.Oggta3Procedure;
 import net.xbtstudio.school.procedures.Oggta2Procedure;
 import net.xbtstudio.school.procedures.Oggta1Procedure;
-import net.xbtstudio.school.procedures.OGGTA6Procedure;
-import net.xbtstudio.school.procedures.DoctorSoundProcedure;
 import net.xbtstudio.school.SchoolMod;
 
 import net.minecraftforge.network.NetworkEvent;
@@ -78,7 +72,7 @@ public class MusicselectionpageButtonMessage {
 		}
 		if (buttonID == 1) {
 
-			Oggta4Procedure.execute(entity);
+			Oggta3Procedure.execute(entity);
 		}
 		if (buttonID == 2) {
 
@@ -86,35 +80,11 @@ public class MusicselectionpageButtonMessage {
 		}
 		if (buttonID == 3) {
 
-			Oggta5Procedure.execute(entity);
+			StopSoundProcedure.execute(world, x, y, z, entity);
 		}
 		if (buttonID == 4) {
 
-			Oggta3Procedure.execute(entity);
-		}
-		if (buttonID == 5) {
-
 			Oggta2Procedure.execute(entity);
-		}
-		if (buttonID == 6) {
-
-			DoctorSoundProcedure.execute(world, x, y, z);
-		}
-		if (buttonID == 7) {
-
-			StopSoundProcedure.execute(world, x, y, z, entity);
-		}
-		if (buttonID == 8) {
-
-			OGGTA6Procedure.execute(entity);
-		}
-		if (buttonID == 9) {
-
-			Oggta7Procedure.execute(entity);
-		}
-		if (buttonID == 10) {
-
-			OpProcedure.execute(world, x, y, z);
 		}
 	}
 

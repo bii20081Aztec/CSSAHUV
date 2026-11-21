@@ -4,7 +4,7 @@ license="MIT License"
 
 [[mods]]
 modId="school"
-version="0.90.9"
+version="2.0.0"
 displayName="Chinese-style school as well as home"
 displayURL="https://space.bilibili.com/1685065897"
 logoFile="logo.png"
@@ -24,6 +24,12 @@ description="\u6A21\u7EC4\u7684\u539F\u4F5C\u8005\u662F\u6C5F\u7AF9\u96E8offical
 
 
 
+[[dependencies.school]]
+    modId="citymod"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
 
 # Start of user code block dependencies configuration
 # End of user code block dependencies configuration

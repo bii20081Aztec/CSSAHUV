@@ -434,6 +434,10 @@ public class SchoolModItems {
 	public static final RegistryObject<Item> BV = block(SchoolModBlocks.BV);
 	public static final RegistryObject<Item> LHOT_CA_6140L = block(SchoolModBlocks.LHOT_CA_6140L);
 	public static final RegistryObject<Item> RHOT_CA_6140L = block(SchoolModBlocks.RHOT_CA_6140L);
+	public static final RegistryObject<Item> ALOPC = block(SchoolModBlocks.ALOPC);
+	public static final RegistryObject<Item> ALOPC_2 = block(SchoolModBlocks.ALOPC_2);
+	public static final RegistryObject<Item> CO_2_GC = block(SchoolModBlocks.CO_2_GC);
+	public static final RegistryObject<Item> CO_2_SWM = block(SchoolModBlocks.CO_2_SWM);
 
 	// Start of user code block custom items
 	// End of user code block custom items

@@ -3,8 +3,8 @@
   "_type": "gui",
   "definition": {
     "type": 0,
-    "width": 260,
-    "height": 160,
+    "width": 180,
+    "height": 110,
     "inventoryOffsetX": 0,
     "inventoryOffsetY": 0,
     "renderBgLayer": true,
@@ -21,8 +21,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 88,
-          "y": 44,
+          "x": 129,
+          "y": 69,
           "locked": false
         }
       },
@@ -35,10 +35,10 @@
           "onClick": {
             "name": "Shutdown"
           },
-          "width": 68,
+          "width": 57,
           "height": 20,
-          "x": 270,
-          "y": 68,
+          "x": 243,
+          "y": 126,
           "locked": false
         }
       },
@@ -49,12 +49,12 @@
           "text": "Blind date you love each other",
           "isUndecorated": false,
           "onClick": {
-            "name": "Oggta4"
+            "name": "Oggta3"
           },
-          "width": 181,
+          "width": 172,
           "height": 20,
-          "x": 88,
-          "y": 68,
+          "x": 128,
+          "y": 148,
           "locked": false
         }
       },
@@ -67,74 +67,10 @@
           "onClick": {
             "name": "Oggta1"
           },
-          "width": 135,
+          "width": 171,
           "height": 20,
-          "x": 88,
-          "y": 110,
-          "locked": false
-        }
-      },
-      {
-        "type": "button",
-        "data": {
-          "name": "button_embrace_spring",
-          "text": "Embrace spring",
-          "isUndecorated": false,
-          "onClick": {
-            "name": "Oggta5"
-          },
-          "width": 129,
-          "height": 20,
-          "x": 88,
-          "y": 89,
-          "locked": false
-        }
-      },
-      {
-        "type": "button",
-        "data": {
-          "name": "button_unafraid",
-          "text": "unafraid",
-          "isUndecorated": false,
-          "onClick": {
-            "name": "Oggta3"
-          },
-          "width": 135,
-          "height": 20,
-          "x": 88,
-          "y": 132,
-          "locked": false
-        }
-      },
-      {
-        "type": "button",
-        "data": {
-          "name": "button_mexican_folk_songs",
-          "text": "Mexican folk songs",
-          "isUndecorated": false,
-          "onClick": {
-            "name": "Oggta2"
-          },
-          "width": 119,
-          "height": 20,
-          "x": 219,
-          "y": 89,
-          "locked": false
-        }
-      },
-      {
-        "type": "button",
-        "data": {
-          "name": "button_naughty_blue_cat",
-          "text": "Naughty blue cat",
-          "isUndecorated": false,
-          "onClick": {
-            "name": "DoctorSound"
-          },
-          "width": 113,
-          "height": 20,
-          "x": 225,
-          "y": 110,
+          "x": 128,
+          "y": 81,
           "locked": false
         }
       },
@@ -149,8 +85,8 @@
           },
           "width": 113,
           "height": 20,
-          "x": 225,
-          "y": 132,
+          "x": 128,
+          "y": 126,
           "locked": false
         }
       },
@@ -161,44 +97,12 @@
           "text": "Ode to the Motherland",
           "isUndecorated": false,
           "onClick": {
-            "name": "OGGTA6"
+            "name": "Oggta2"
           },
-          "width": 135,
+          "width": 171,
           "height": 20,
-          "x": 88,
-          "y": 154,
-          "locked": false
-        }
-      },
-      {
-        "type": "button",
-        "data": {
-          "name": "button_pla_march",
-          "text": "PLA March",
-          "isUndecorated": false,
-          "onClick": {
-            "name": "Oggta7"
-          },
-          "width": 113,
-          "height": 20,
-          "x": 225,
-          "y": 154,
-          "locked": false
-        }
-      },
-      {
-        "type": "button",
-        "data": {
-          "name": "button_everyday_life_under_the_eternal",
-          "text": "Everyday Life Under the Eternal Stars",
-          "isUndecorated": false,
-          "onClick": {
-            "name": "Op"
-          },
-          "width": 250,
-          "height": 20,
-          "x": 88,
-          "y": 176,
+          "x": 128,
+          "y": 103,
           "locked": false
         }
       }

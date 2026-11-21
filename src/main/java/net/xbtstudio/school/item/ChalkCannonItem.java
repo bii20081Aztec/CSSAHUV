@@ -1,7 +1,6 @@
 
 package net.xbtstudio.school.item;
 
-import net.xbtstudio.school.procedures.ChalkRFColdProcedure;
 import net.xbtstudio.school.entity.ChalkCannonProjectileEntity;
 
 import net.minecraft.world.level.block.state.BlockState;
@@ -65,7 +64,6 @@ public class ChalkCannonItem extends Item {
 							player.getInventory().removeItem(stack);
 					}
 				}
-				ChalkRFColdProcedure.execute();
 			}
 		}
 	}

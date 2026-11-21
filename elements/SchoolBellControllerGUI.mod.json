@@ -4,7 +4,7 @@
   "definition": {
     "type": 0,
     "width": 220,
-    "height": 180,
+    "height": 170,
     "inventoryOffsetX": 0,
     "inventoryOffsetY": 0,
     "renderBgLayer": true,
@@ -22,7 +22,7 @@
             "falpha": 0.0
           },
           "x": 108,
-          "y": 36,
+          "y": 40,
           "locked": false
         }
       },
@@ -30,15 +30,15 @@
         "type": "button",
         "data": {
           "name": "button_class_beginover",
-          "text": "Class Begin/Over",
+          "text": "Class is over",
           "isUndecorated": false,
           "onClick": {
             "name": "ClassBeginOver"
           },
-          "width": 93,
+          "width": 80,
           "height": 20,
-          "x": 107,
-          "y": 124,
+          "x": 238,
+          "y": 148,
           "locked": false
         }
       },
@@ -51,10 +51,10 @@
           "onClick": {
             "name": "Recess"
           },
-          "width": 113,
+          "width": 55,
           "height": 20,
-          "x": 205,
-          "y": 124,
+          "x": 263,
+          "y": 126,
           "locked": false
         }
       },
@@ -69,8 +69,8 @@
           },
           "width": 120,
           "height": 20,
-          "x": 107,
-          "y": 58,
+          "x": 108,
+          "y": 60,
           "locked": false
         }
       },
@@ -83,10 +83,10 @@
           "onClick": {
             "name": "DancingYouth"
           },
-          "width": 93,
+          "width": 108,
           "height": 20,
-          "x": 107,
-          "y": 102,
+          "x": 108,
+          "y": 104,
           "locked": false
         }
       },
@@ -99,10 +99,10 @@
           "onClick": {
             "name": "ColorfulSunshine"
           },
-          "width": 113,
+          "width": 99,
           "height": 20,
-          "x": 205,
-          "y": 102,
+          "x": 219,
+          "y": 104,
           "locked": false
         }
       },
@@ -117,8 +117,8 @@
           },
           "width": 93,
           "height": 20,
-          "x": 107,
-          "y": 80,
+          "x": 108,
+          "y": 82,
           "locked": false
         }
       },
@@ -134,7 +134,7 @@
           "width": 113,
           "height": 20,
           "x": 205,
-          "y": 80,
+          "y": 81,
           "locked": false
         }
       },
@@ -149,8 +149,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 111,
-          "y": 190,
+          "x": 108,
+          "y": 191,
           "locked": false
         }
       },
@@ -166,7 +166,7 @@
           "width": 55,
           "height": 20,
           "x": 263,
-          "y": 36,
+          "y": 39,
           "locked": false
         }
       },
@@ -174,15 +174,15 @@
         "type": "button",
         "data": {
           "name": "button_nap_bell",
-          "text": "Nap bell",
+          "text": "Custom Nap",
           "isUndecorated": false,
           "onClick": {
-            "name": "SNEA"
+            "name": "Msind"
           },
           "width": 88,
           "height": 20,
           "x": 230,
-          "y": 58,
+          "y": 60,
           "locked": false
         }
       },
@@ -197,47 +197,40 @@
           },
           "width": 128,
           "height": 20,
-          "x": 107,
-          "y": 146,
+          "x": 108,
+          "y": 148,
           "locked": false
         }
       },
       {
         "type": "button",
         "data": {
-          "name": "button_selfdevised_exercises2",
-          "text": "Self-devised exercises2",
+          "name": "button_the_bell_for_class_dismissal",
+          "text": "Modern traditional class bell",
           "isUndecorated": false,
-          "width": 128,
+          "onClick": {
+            "name": "Oggta"
+          },
+          "width": 210,
           "height": 20,
-          "x": 107,
-          "y": 168,
+          "x": 108,
+          "y": 170,
           "locked": false
         }
       },
       {
         "type": "button",
         "data": {
-          "name": "button_selfdevised3",
-          "text": "Self-devised3",
+          "name": "button_selfdevised_exercises1",
+          "text": "Self-devised exercises II",
           "isUndecorated": false,
-          "width": 80,
+          "onClick": {
+            "name": "Self1"
+          },
+          "width": 153,
           "height": 20,
-          "x": 238,
-          "y": 146,
-          "locked": false
-        }
-      },
-      {
-        "type": "button",
-        "data": {
-          "name": "button_selfdevised4",
-          "text": "Self-devised4",
-          "isUndecorated": false,
-          "width": 80,
-          "height": 20,
-          "x": 238,
-          "y": 168,
+          "x": 108,
+          "y": 126,
           "locked": false
         }
       }

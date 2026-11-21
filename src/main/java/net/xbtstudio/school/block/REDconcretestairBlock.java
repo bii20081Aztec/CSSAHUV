@@ -13,7 +13,7 @@ import net.minecraft.core.BlockPos;
 
 public class REDconcretestairBlock extends SlabBlock {
 	public REDconcretestairBlock() {
-		super(BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.STONE).strength(1f, 10f));
+		super(BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.STONE).strength(1f, 10f).dynamicShape());
 	}
 
 	@Override

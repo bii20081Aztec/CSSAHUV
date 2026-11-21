@@ -12,7 +12,7 @@ import net.minecraft.core.BlockPos;
 
 public class LaboratoryLightBlock extends SlabBlock {
 	public LaboratoryLightBlock() {
-		super(BlockBehaviour.Properties.of().sound(SoundType.LANTERN).strength(1f, 10f).lightLevel(s -> 15).hasPostProcess((bs, br, bp) -> true).emissiveRendering((bs, br, bp) -> true));
+		super(BlockBehaviour.Properties.of().sound(SoundType.LANTERN).strength(1f, 10f).lightLevel(s -> 15).hasPostProcess((bs, br, bp) -> true).emissiveRendering((bs, br, bp) -> true).dynamicShape());
 	}
 
 	@Override

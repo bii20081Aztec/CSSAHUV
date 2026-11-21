@@ -1119,19 +1119,6 @@
       }
     },
     {
-      "name": "ChalkRFCold",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "chalk_rf_cold",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/ChalkRFColdProcedure.java"
-        ],
-        "dependencies": []
-      }
-    },
-    {
       "name": "WindowBlackDownSingle",
       "type": "block",
       "compiles": true,
@@ -9312,36 +9299,6 @@
       }
     },
     {
-      "name": "DoctorSound",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "doctor_sound",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/DoctorSoundProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
       "name": "Ubuntu",
       "type": "block",
       "compiles": true,
@@ -9632,44 +9589,6 @@
       "metadata": {
         "files": [
           "src/main/java/net/xbtstudio/school/procedures/Oggta3Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/oggta"
-    },
-    {
-      "name": "Oggta4",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "oggta_4",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/Oggta4Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/oggta"
-    },
-    {
-      "name": "Oggta5",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "oggta_5",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/Oggta5Procedure.java"
         ],
         "dependencies": [
           {
@@ -10299,40 +10218,6 @@
       }
     },
     {
-      "name": "Napbell",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "napbell",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/NapbellProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
       "name": "HPC",
       "type": "block",
       "compiles": true,
@@ -10699,44 +10584,6 @@
           "src/main/resources/assets/school/blockstates/ndvr.json"
         ]
       }
-    },
-    {
-      "name": "OGGTA6",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "oggta_6",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/OGGTA6Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/oggta"
-    },
-    {
-      "name": "Oggta7",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "oggta_7",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/Oggta7Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      },
-      "path": "~/oggta"
     },
     {
       "name": "PCLON",
@@ -11723,88 +11570,6 @@
       }
     },
     {
-      "name": "SNE",
-      "type": "gui",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sne",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/network/SNEButtonMessage.java",
-          "src/main/java/net/xbtstudio/school/world/inventory/SNEMenu.java",
-          "src/main/java/net/xbtstudio/school/client/gui/SNEScreen.java"
-        ]
-      }
-    },
-    {
-      "name": "SNEA",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "snea",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/SNEAProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
-      "name": "Conquer",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "conquer",
-      "metadata": {
-        "files": [
-          "src/main/java/net/xbtstudio/school/procedures/ConquerProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
       "name": "Msind",
       "type": "procedure",
       "compiles": true,
@@ -12258,6 +12023,175 @@
         ]
       },
       "path": "~/VS"
+    },
+    {
+      "name": "Oggta",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "oggta",
+      "metadata": {
+        "files": [
+          "src/main/java/net/xbtstudio/school/procedures/OggtaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/oggta"
+    },
+    {
+      "name": "Self1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "self_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/xbtstudio/school/procedures/Self1Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Alopc",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alopc",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/school/models/block/alopc.json",
+          "src/main/java/net/xbtstudio/school/block/AlopcBlock.java",
+          "src/main/resources/assets/school/blockstates/alopc.json",
+          "src/main/resources/assets/school/models/item/alopc.json",
+          "src/main/resources/data/school/loot_tables/blocks/alopc.json"
+        ]
+      }
+    },
+    {
+      "name": "Alopc2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alopc_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/school/loot_tables/blocks/alopc_2.json",
+          "src/main/resources/assets/school/models/block/alopc_2.json",
+          "src/main/resources/assets/school/models/item/alopc_2.json",
+          "src/main/resources/assets/school/blockstates/alopc_2.json",
+          "src/main/java/net/xbtstudio/school/block/Alopc2Block.java"
+        ]
+      }
+    },
+    {
+      "name": "CO2GC",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "co_2_gc",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/school/models/block/co_2_gc.json",
+          "src/main/resources/assets/school/models/item/co_2_gc.json",
+          "src/main/resources/assets/school/blockstates/co_2_gc.json",
+          "src/main/resources/data/school/loot_tables/blocks/co_2_gc.json",
+          "src/main/java/net/xbtstudio/school/block/CO2GCBlock.java"
+        ]
+      },
+      "path": "~/VS"
+    },
+    {
+      "name": "CO2SWM",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "co_2_swm",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/school/models/item/co_2_swm.json",
+          "src/main/resources/data/school/loot_tables/blocks/co_2_swm.json",
+          "src/main/java/net/xbtstudio/school/block/CO2SWMBlock.java",
+          "src/main/resources/assets/school/blockstates/co_2_swm.json",
+          "src/main/resources/assets/school/models/block/co_2_swm.json"
+        ]
+      },
+      "path": "~/VS"
+    },
+    {
+      "name": "USBNO",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "usbno",
+      "metadata": {
+        "files": [
+          "src/main/java/net/xbtstudio/school/procedures/USBNOProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -12412,6 +12346,7 @@
       "block.school.ontheminislidingwindow_black_1": "on the mini sliding window (Black)",
       "block.school.toiletdoors_mi": "Toilet doors",
       "block.school.casementwindows_11": "Casement windows 1x1 black",
+      "gui.school.school_bell_controller_gui.button_the_bell_for_class_dismissal": "Modern traditional class bell",
       "gui.school.school_bell_controller_gui.button_eye_exercises": "Eye exercises",
       "block.school.casementwindows_12": "Casement windows 1x1",
       "item.school.sighing_cat_spawn_egg": "Sighing Cat Spawn Egg",
@@ -12431,7 +12366,7 @@
       "gui.school.musicselectionpage.button_go_downstairs": "Recess",
       "block.school.glass_floor": "Glass Floor",
       "block.school.toiletdoors_on": "Toilet doors",
-      "block.school.dvbcable": "Digital Video Cable TV Set-Top Box",
+      "block.school.dvbcable": "DVB CABLE",
       "block.school.bsarb": "Base station antenna ( RRU ) bracket",
       "block.school.everyday": "§4Every day",
       "block.school.smallslidingwindowgre": "Small sliding window (Green)",
@@ -12446,7 +12381,7 @@
       "block.school.mopsink": "Mop sink",
       "block.school.laptop": "Laptop",
       "block.school.slidingwindows_blue": "Sliding windows (Blue)",
-      "block.school.old_pc": "Horizontal computer with CRT monitor",
+      "block.school.old_pc": "Old Pc",
       "block.school.outdoorslidingdoors_1": "Outdoor sliding door structure",
       "block.school.toiletdoorpanels_mi": "Toilet door panels",
       "block.school.oncq": "Curtain",
@@ -12455,7 +12390,7 @@
       "item_group.school.ve": "Vocational education",
       "block.school.bsa": "Base station antenna ( RRU )",
       "block.school.laboratoryexhausthood_2_x_2": "Laboratory exhaust hood",
-      "gui.school.school_bell_controller_gui.button_class_beginover": "Class Begin/Over",
+      "gui.school.school_bell_controller_gui.button_class_beginover": "Class is over",
       "block.school.ontheminislidingwindow": "on the mini sliding window",
       "block.school.caasementwindows_1x_2": "Casement windows 1x2 black",
       "block.school.seewo_bsod.description_0": "mcmod Imposter",
@@ -12477,14 +12412,12 @@
       "block.school.seewo_bsod": "§6Seewo BSOD",
       "block.school.largeglasswindows_black": "Large glass window (Black)",
       "block.school.oic": "Outdoor integrated cabinet ( BBU )",
-      "gui.school.sne.button_conquer": "Conquer",
       "block.school.window_white_down": "Window White Down",
       "subtitles.colorfulsunshine": "Play - Colorful Sunshine",
       "gui.school.nocat.label_you_have_been_attacked_by_a_cat": "You have been attacked by a cat, and you are attacked by a cat,",
       "block.school.largeglasswindow_q": "Large glass window",
       "advancements.angry_chemistry_teacher.descr": "Using an alcohol lamp to heat the alcohol lamp!",
       "block.school.squattingurinal_1": "Squatting urinal",
-      "gui.school.sne.button_forget_the_time": "Forget the time",
       "advancements.time_changed.descr": "Shoot Something with Chalk Cannon!",
       "advancements.mygraduationseason.title": "My graduation season",
       "block.school.classroom_iron_door": "Classroom iron door",
@@ -12493,6 +12426,7 @@
       "gui.school.school_bell_controller_gui.button_colorful_sunshine": "Primary Exercises",
       "block.school.smallslidinwindowblue": "Small sliding window (Blue)",
       "gui.school.school_bell_controller_gui.button_selfdevised_exercises2": "Self-devised exercises2",
+      "gui.school.school_bell_controller_gui.button_selfdevised_exercises1": "Self-devised exercises II",
       "block.school.extralargeslidingwindows_blue_1": "Extra-large sliding windows (Blue)",
       "advancements.computer_time.descr": "Own a PC!",
       "advancements.placeanyairconditioner.descr": "Sorry, we don\u0027t have any money to install air conditioning",
@@ -12500,8 +12434,9 @@
       "block.school.main_unit": "Main Unit",
       "block.school.bipom_86t": "Built-in panel optical modem (86 type)",
       "gui.school.musicselectionpage.button_naughty_blue_cat": "Naughty blue cat",
-      "block.school.dvbts": "Digital Satellite Ground TV Set-Top Box",
+      "block.school.dvbts": "DVB-T-S",
       "advancements.seewoq.title": "USB flash drive guillotine",
+      "block.school.co_2_gc": "CO2 Gas Cylinder",
       "block.school.window_white_down_single": "Window White Down Single",
       "block.school.ac_large_out": "AC Large Out",
       "block.school.sc_2": "Surveillance camera",
@@ -12534,7 +12469,7 @@
       "block.school.windowairconditionergreenwindow": "Window air conditioner (green window)",
       "block.school.greenconcretestair": "Green Concrete Stair",
       "item.school.chip": "Chip",
-      "block.school.old_pc_gslc": "Horizontal computer with CRT monitor - with Genshin Impact",
+      "block.school.old_pc_gslc": "Old Pc",
       "block.school.boe": "Enterprise router",
       "block.school.nocrttv": "NO CRT TV",
       "subtitles.welcometoeijing": "Naughty blue cat 3,000 questions",
@@ -12547,8 +12482,8 @@
       "block.school.orangeconcretestair": "Orange Concrete Wall",
       "block.school.q_largeglassslidingwindows": "Large glass sliding windows",
       "block.school.canteenkitchenstove": "Cafeteria kitchen sink",
+      "block.school.co_2_swm": "CO2 Shielded Welding Machine",
       "block.school.window_white_up": "Window White Up",
-      "gui.school.sne.label_school_nap_bell_expansion_panel": "School nap bell expansion panel",
       "block.school.tall_wall": "White Tall Wall",
       "gui.school.musicselectionpage.button_dancing_youth": "Dancing youth",
       "subtitles.shoot": "ChalkHairSprayer:Shoot",
@@ -12632,7 +12567,7 @@
       "block.school.caasementwindows_1x_22": "Casement windows 1x2",
       "block.school.white_concrete_stair": "White Concrete Stair",
       "block.school.ltabswb": "Large top-and-bottom sliding window (Black)",
-      "block.school.pcmc": "Hisense 23.8\" Monitor  PC Minecraft",
+      "block.school.pcmc": "Hisense 23.8\" Monitor Minecraft",
       "block.school.ontheminislidingwindow_blue": "on the mini sliding window (Blue)",
       "block.school.window_black_down": "Window Black Down",
       "block.school.smallwindowsgreen": "2x2 windows ( green )",
@@ -12661,7 +12596,7 @@
       "block.school.acin_b": "Acin B",
       "block.school.window_old_down_single": "Window Old Down Single",
       "block.school.cafeteriakitchensink": "Cafeteria kitchen sink",
-      "block.school.fm_radio": "FM DAB Radio",
+      "block.school.fm_radio": "FM Radio",
       "block.school.lawn": "Lawn",
       "block.school.minislidingwindow_blue": "Small sliding window (Blue)",
       "block.school.prs": "Public restroom sink",
@@ -12685,7 +12620,6 @@
       "advancements.angry_chemistry_teacher.title": "Angry Chemistry Teacher",
       "block.school.minislidingwindow_green": "Small sliding window (Green)",
       "itemGroup.tablaboratory": "Laboratory",
-      "gui.school.sne.button_my_future_is_not_dream": "My future is not dream",
       "block.school.printer": "Printer",
       "block.school.extralargeslidingwindows_blue": "Extra-large sliding windows (Blue)",
       "block.school.q_largeglassslidingwindowsblack": "Large glass sliding windows",
@@ -12710,6 +12644,7 @@
       "block.school.minislidingwindow_black_1": "Small sliding window (Black)",
       "block.school.rs": "Roma stick",
       "advancements.tvas.title": "Televisions were placed",
+      "block.school.alopc": "All-in-one desktop computer",
       "block.school.slidingwindows_black": "Sliding windows (Black)",
       "block.school.tosao": "Toilet Door Stopper Assembly",
       "block.school.bdp": "Benchtop drill press",
@@ -12717,6 +12652,7 @@
       "block.school.smart_brand_on": "Smart Brand Power On",
       "block.school.largeslidingwindows_black": "Large sliding windows (Black)",
       "block.school.offs_network": "June 1st Childrens Network",
+      "block.school.alopc_2": "All-in-one desktop computer",
       "block.school.laboratory_light": "Laboratory Light",
       "item.school.chalk_hair_sprayer": "Chalk Hair Sprayer",
       "block.school.glass_door": "Glass Door",
@@ -12739,7 +12675,7 @@
       "block.school.white_concrete_wall": "White Concrete Wall",
       "gui.school.nocat.label_you_still_want_to_be_reborn_dre": "You still want to be reborn? Dream on. Clicking does nothing.",
       "block.school.visualacuitychart": "Visual Acuity Chart",
-      "block.school.crttv": "CRT TV ON",
+      "block.school.crttv": "CRT TV",
       "block.school.codeforstudents": "Code For Students",
       "advancements.yourclassisverygood.descr": "Your class is very good",
       "block.school.casementwindows_1": "Casement windows 1x1",
@@ -12752,6 +12688,7 @@
       "block.school.ontheminislidingwindow_black": "on the mini sliding window (Black)",
       "block.school.smallslidingwindowgree": "Small sliding window (Green)",
       "block.school.ac_bracket": "Ac Bracket",
+      "block.school.alopc.description_0": "§fHisense 24N3G §7IPS Monitor - Education Edition",
       "gui.school.school_bell_controller_gui.button_go_downstairs": "Recess",
       "block.school.antitheftnets_2x_2": "Anti-theft nets 2X2",
       "block.school.smallwindowsblack": "Small windows ( black )",
@@ -12782,13 +12719,13 @@
       "block.school.circularairconditioning": "Acin D",
       "block.school.notv": "NO TV",
       "block.school.o_rb": "Opened Roman blinds",
-      "gui.school.school_bell_controller_gui.button_nap_bell": "Nap bell",
+      "gui.school.school_bell_controller_gui.button_nap_bell": "Custom Nap",
       "block.school.extralargeslidingwindows_green_1": "Extra-large sliding windows (Green)",
       "block.school.window_black_up": "Window Black Up",
       "block.school.pc.description_0": "§fHisense 24N3G §7IPS Monitor - Education Edition",
       "block.school.june_1st_childrens_network": "June 1st Childrens Network",
       "block.school.smallwindowsblue": "2x2 windows ( blue )",
-      "block.school.dtmbdvbt": "Digital TV antenna（DTMB DVB-T）",
+      "block.school.dtmbdvbt": "DTMB DVB-T",
       "block.school.window_black_down_single": "Window Black Down Single",
       "block.school.blackconcretestair": "black Concrete Stair",
       "block.school.cornerwindows_hengsu": "Corner windows Hengsu ( white )",
@@ -12814,6 +12751,7 @@
       "gui.school.nocat.button_rebirth": "Rebirth",
       "item_group.school.student": "Student",
       "block.school.pclon": "Hisense 27\" Monitor PC (win11）",
+      "block.school.alopc_2.description_0": "§fHisense 24N3G §7IPS Monitor - Education Edition",
       "block.school.sswbo": "Sliding sash window (Black)",
       "gui.school.musicselectionpage.button_blind_date_you_love_each_other": "Blind date you love each other",
       "item.school.us_bdrive": "USB drive",
@@ -12876,7 +12814,7 @@
       "block.school.broadcastcrew": "Broadcast crew",
       "block.school.smallslidingwindow_blue": "Small sliding window (Blue)",
       "block.school.smallslidingwindow": "Small sliding window",
-      "block.school.old_pc_on": "Horizontal computer with CRT monitor-ON",
+      "block.school.old_pc_on": "Old Pc",
       "block.school.tdsa": "Toilet Door Stopper Assembly",
       "advancements.school_mod.descr": "Is it school or prison?",
       "block.school.smallwindowswhite": "1X2 windows ( white )",
@@ -12933,9 +12871,10 @@
       "block.school.ontheminislidingwindow_black_1": "上迷你推拉窗（黑）",
       "block.school.toiletdoors_mi": "厕所门",
       "block.school.casementwindows_11": "平开窗1X1 黑色",
-      "block.school.casementwindows_12": "平开窗1X1 黑色",
-      "gui.school.school_bell_controller_gui.button_eye_exercises": "眼保健操",
+      "gui.school.school_bell_controller_gui.button_the_bell_for_class_dismissal": "上课经典铃",
       "item.school.sighing_cat_spawn_egg": "Sighing Cat Spawn Egg",
+      "gui.school.school_bell_controller_gui.button_eye_exercises": "眼保健操",
+      "block.school.casementwindows_12": "平开窗1X1 黑色",
       "block.school.hpmpc": "带有电脑的电脑桌",
       "gui.school.musicselectionpage.button_running_drills": "Running drill music",
       "block.school.greytallwall": "灰色高墙",
@@ -12961,23 +12900,23 @@
       "item_group.school.laboratory": "电子设备和杂物",
       "block.school.school_bell_controller": "学校铃声控制器",
       "block.school.minigreenvintageglasswindows": "迷你绿色老式玻璃窗 ( 下半 )",
-      "block.school.desk": "课桌",
       "block.school.smallslidingwindobk": "推拉窗  ( 黑色 )",
+      "block.school.desk": "课桌",
       "advancements.paperless_office.descr": "使用打印机打印一些东西",
       "block.school.rrh": "罗马杆挂钩 ",
       "block.school.mopsink": "拖布池",
       "block.school.laptop": "笔记本电脑",
       "block.school.slidingwindows_blue": "推拉窗 ( 蓝色 )",
       "block.school.old_pc": "带有CRT显示器的卧式电脑",
-      "block.school.outdoorslidingdoors_1": "户外推拉门结构",
-      "block.school.toiletdoorpanels_mi": "厕所门板",
       "block.school.oncq": "窗帘",
+      "block.school.toiletdoorpanels_mi": "厕所门板",
+      "block.school.outdoorslidingdoors_1": "户外推拉门结构",
       "block.school.largeslidingwindobbk": "大推拉窗（黑）",
       "block.school.deskwithdesktopcomputer": "带有台式电脑的桌子",
       "item_group.school.ve": "职业教育",
       "block.school.bsa": "基站天线 ( RRU )",
       "block.school.laboratoryexhausthood_2_x_2": "实验室排风罩",
-      "gui.school.school_bell_controller_gui.button_class_beginover": "上下课铃",
+      "gui.school.school_bell_controller_gui.button_class_beginover": "下课",
       "block.school.ontheminislidingwindow": "上迷你推拉窗",
       "block.school.caasementwindows_1x_2": "平开窗1X2 黑色",
       "block.school.seewo_bsod.description_0": "§5MC百科 Imposter",
@@ -12988,8 +12927,8 @@
       "block.school.wi_fi_6_cmont": " WiFi6 吸顶ONT",
       "block.school.sswog": "上下推拉窗 ( 绿 )",
       "block.school.pipe": "桥架",
-      "block.school.toiletdoors_mion": "厕所门",
       "subtitles.smgshoot": "粉笔头冲锋枪：射击",
+      "block.school.toiletdoors_mion": "厕所门",
       "subtitles.classover-ring": "铃声：响起",
       "item.school.ferule": "戒尺",
       "block.school.smallwindowsblack_1": "带横杠小窗户 ( 黑色 )",
@@ -12999,14 +12938,12 @@
       "block.school.seewo_bsod": "§3蓝屏的希沃一体机",
       "block.school.largeglasswindows_black": "大玻璃窗（黑）",
       "block.school.oic": "室外一体化机柜 ( BBU )",
-      "gui.school.sne.button_conquer": "征服",
       "block.school.window_white_down": "白色玻璃窗（下半）",
       "subtitles.colorfulsunshine": "七彩阳光：播放",
       "gui.school.nocat.label_you_have_been_attacked_by_a_cat": "一只猫对你哈气，给你哈气死了",
       "block.school.largeglasswindow_q": "大玻璃窗",
       "advancements.angry_chemistry_teacher.descr": "使用酒精灯加热酒精灯！",
       "block.school.squattingurinal_1": "蹲便器",
-      "gui.school.sne.button_forget_the_time": "忘记时间",
       "advancements.time_changed.descr": "使用粉笔头大炮射点什么",
       "advancements.mygraduationseason.title": "我的毕业季",
       "block.school.classroom_iron_door": "教室铁门",
@@ -13014,16 +12951,18 @@
       "gui.school.musicselectionpage.button_shut_down": "关闭",
       "gui.school.school_bell_controller_gui.button_colorful_sunshine": "小学广播操",
       "block.school.smallslidinwindowblue": "推拉窗 ( 蓝色 )",
-      "gui.school.school_bell_controller_gui.button_selfdevised_exercises2": "自编操2",
+      "gui.school.school_bell_controller_gui.button_selfdevised_exercises2": "",
+      "gui.school.school_bell_controller_gui.button_selfdevised_exercises1": "自编操 II",
       "block.school.extralargeslidingwindows_blue_1": "特大推拉窗 （蓝）",
-      "block.school.studyhard": "§4好好学习",
-      "advancements.placeanyairconditioner.descr": "对不起,我们没有任何钱装空调 ",
       "advancements.computer_time.descr": "拥有一台电脑！",
+      "advancements.placeanyairconditioner.descr": "对不起,我们没有任何钱装空调 ",
+      "block.school.studyhard": "§4好好学习",
       "block.school.main_unit": "电脑主机",
       "block.school.bipom_86t": "内嵌式面板光猫 ( 86型 )",
       "gui.school.musicselectionpage.button_naughty_blue_cat": "淘气蓝猫",
       "advancements.seewoq.title": "U盘断头台",
       "block.school.dvbts": "卫星-地面电视接收机 （DVB）",
+      "block.school.co_2_gc": "CO2气罐",
       "block.school.window_white_down_single": "迷你白色玻璃窗（下半）",
       "block.school.ac_large_out": "大型空调外机",
       "block.school.sc_2": "监控摄像头",
@@ -13069,8 +13008,8 @@
       "block.school.orangeconcretestair": "橙色混凝土台阶",
       "block.school.q_largeglassslidingwindows": "大玻璃推拉窗 ",
       "block.school.canteenkitchenstove": "食堂厨房灶台 ",
+      "block.school.co_2_swm": "CO2保护式电焊机",
       "block.school.window_white_up": "白色玻璃窗（上半）",
-      "gui.school.sne.label_school_nap_bell_expansion_panel": "学校午睡铃扩展面板",
       "block.school.tall_wall": "白色高墙",
       "gui.school.musicselectionpage.button_dancing_youth": "",
       "subtitles.shoot": "粉笔头发射器：射击",
@@ -13117,6 +13056,7 @@
       "block.school.pushandpullchalkboard_2": "推拉黑板  ( 开启 )",
       "itemGroup.tab_laboratory": "电子设备和杂物",
       "block.school.orangeconcretestair_q": "橙色混凝土墙",
+      "block.school.fu.description_0": "Happy New Year! 新年快乐！",
       "block.school.white_board": "传统白板",
       "advancements.tvas.descr": "您购买了一台新的电视并放置在了家里",
       "item.school.colorful_ink_bags": "彩色墨囊",
@@ -13206,7 +13146,6 @@
       "block.school.minislidingwindow_green": "迷你推拉窗（绿）",
       "advancements.angry_chemistry_teacher.title": "化学老师发出尖锐的爆鸣声",
       "itemGroup.tablaboratory": "实验室",
-      "gui.school.sne.button_my_future_is_not_dream": "我的未来不是梦",
       "block.school.printer": "打印机",
       "block.school.extralargeslidingwindows_blue": "特大推拉窗 （蓝）",
       "block.school.q_largeglassslidingwindowsblack": "大玻璃推拉窗 ",
@@ -13231,6 +13170,7 @@
       "block.school.minislidingwindow_black_1": "迷你推拉窗（黑）",
       "block.school.rs": "罗马杆",
       "advancements.tvas.title": "放置了电视 ",
+      "block.school.alopc": "一体式台式计算机",
       "block.school.slidingwindows_black": "推拉窗  ( 黑色 )",
       "block.school.tosao": "厕所门挡板组合",
       "block.school.bdp": "台式钻床",
@@ -13238,6 +13178,7 @@
       "block.school.smart_brand_on": "智能班牌（打开）",
       "block.school.largeslidingwindows_black": "大推拉窗（黑）",
       "block.school.offs_network": "§e英语护眼早教点读机",
+      "block.school.alopc_2": "一体式台式计算机",
       "block.school.laboratory_light": "实验室灯",
       "item.school.chalk_hair_sprayer": "粉笔发射器",
       "block.school.glass_door": "玻璃门",
@@ -13273,6 +13214,7 @@
       "block.school.ontheminislidingwindow_black": "上迷你推拉窗（黑）",
       "block.school.smallslidingwindowgree": "推拉窗 ( 绿色 )",
       "block.school.ac_bracket": "空调支架",
+      "block.school.alopc.description_0": "",
       "gui.school.school_bell_controller_gui.button_go_downstairs": "大课间",
       "block.school.antitheftnets_2x_2": "防盗网 2X2",
       "block.school.smallwindowsblack": "带横杠窗户 ( 黑色 )",
@@ -13313,7 +13255,7 @@
       "block.school.window_black_down_single": "迷你黑色玻璃窗（下半）",
       "block.school.blackconcretestair": "黑色混凝土台阶",
       "block.school.cornerwindows_hengsu": "带横杠转角窗户 ( 白色 )",
-      "gui.school.school_bell_controller_gui.button_selfdevised_exercises": "自编操",
+      "gui.school.school_bell_controller_gui.button_selfdevised_exercises": "自编操 I",
       "block.school.slidingwindows_black_1": "推拉窗  ( 黑色 )",
       "gui.school.nocat.label_and_you_can_find_a_way_to_do_it": "你可以自己想办法做到，哈哈哈",
       "block.school.projector": "投影仪",
@@ -13335,6 +13277,7 @@
       "gui.school.nocat.button_rebirth": "重生",
       "item_group.school.student": "学生",
       "block.school.pclon": "Hisense 27\" 显示器 电脑 (win11）",
+      "block.school.alopc_2.description_0": "",
       "block.school.sswbo": "上下推拉窗 ( 黑 )",
       "gui.school.musicselectionpage.button_blind_date_you_love_each_other": "相亲你相爱",
       "item.school.us_bdrive": "U盘",
@@ -13407,9 +13350,9 @@
       "block.school.antitheftnets_2_x_1": "防盗网 2X1",
       "block.school.largeslidingwindows_blue_1": "大推拉窗（蓝）",
       "block.school.windowairconditioning": "窗式空调",
-      "gui.school.school_bell_controller_gui.button_selfdevised3": "自编操3",
+      "gui.school.school_bell_controller_gui.button_selfdevised3": "",
       "block.school.smallwindowsgreen_1": "带横杠小窗户 ( 蓝色 )",
-      "gui.school.school_bell_controller_gui.button_selfdevised4": "自编操4",
+      "gui.school.school_bell_controller_gui.button_selfdevised4": "",
       "block.school.easicamera": "视频展台",
       "gui.school.printer_gui.label_empty": "打印机",
       "block.school.yellowconcretestair": "黄色混凝土台阶",
@@ -13466,7 +13409,7 @@
   "workspaceSettings": {
     "modid": "school",
     "modName": "Chinese-style school as well as home",
-    "version": "0.90.9",
+    "version": "2.0.0",
     "description": "模组的原作者是江竹雨offical，目前作者不是原作者，所以模组会按照新作者的想法来做，部分技术基于DeepSeek，贡献者: MC百科 Imposter",
     "author": "Noel-Cornehl 江竹雨offical",
     "websiteURL": "https://space.bilibili.com/1685065897",
@@ -13475,7 +13418,9 @@
     "modPicture": "schoolnext",
     "requiredMods": [],
     "dependencies": [],
-    "dependants": [],
+    "dependants": [
+      "citymod"
+    ],
     "mcreatorDependencies": [],
     "currentGenerator": "forge-1.20.1",
     "credits": "By MCreator DeepSeek",

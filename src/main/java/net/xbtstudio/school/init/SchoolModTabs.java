@@ -95,6 +95,8 @@ public class SchoolModTabs {
 				tabData.accept(SchoolModBlocks.BOE.get().asItem());
 				tabData.accept(SchoolModBlocks.GPONXGSPONCCOLT.get().asItem());
 				tabData.accept(SchoolModBlocks.BSARB.get().asItem());
+				tabData.accept(SchoolModBlocks.ALOPC.get().asItem());
+				tabData.accept(SchoolModBlocks.ALOPC_2.get().asItem());
 			}).build());
 	public static final RegistryObject<CreativeModeTab> SCHOOL = REGISTRY.register("school",
 			() -> CreativeModeTab.builder().title(Component.translatable("item_group.school.school")).icon(() -> new ItemStack(Blocks.BELL)).displayItems((parameters, tabData) -> {
@@ -363,6 +365,8 @@ public class SchoolModTabs {
 				tabData.accept(SchoolModBlocks.BV.get().asItem());
 				tabData.accept(SchoolModBlocks.LHOT_CA_6140L.get().asItem());
 				tabData.accept(SchoolModBlocks.RHOT_CA_6140L.get().asItem());
+				tabData.accept(SchoolModBlocks.CO_2_GC.get().asItem());
+				tabData.accept(SchoolModBlocks.CO_2_SWM.get().asItem());
 			}).withSearchBar().withTabsBefore(BUILD.getId()).build());
 
 	@SubscribeEvent

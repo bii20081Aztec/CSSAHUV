@@ -26,7 +26,6 @@ import net.xbtstudio.school.SchoolMod;
 import net.minecraftforge.registries.RegistryObject;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.common.ForgeSpawnEggItem;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.Item;
@@ -371,7 +370,6 @@ public class SchoolModItems {
 	public static final RegistryObject<Item> CLASSROOM_IRON_DOOR = doubleBlock(SchoolModBlocks.CLASSROOM_IRON_DOOR);
 	public static final RegistryObject<Item> SETSQUAREBLA = block(SchoolModBlocks.SETSQUAREBLA);
 	public static final RegistryObject<Item> FERUL = block(SchoolModBlocks.FERUL);
-	public static final RegistryObject<Item> SIGHING_CAT_SPAWN_EGG = REGISTRY.register("sighing_cat_spawn_egg", () -> new ForgeSpawnEggItem(SchoolModEntities.SIGHING_CAT, -1, -1, new Item.Properties()));
 	public static final RegistryObject<Item> TVDVB = block(SchoolModBlocks.TVDVB);
 	public static final RegistryObject<Item> HPC = block(SchoolModBlocks.HPC);
 	public static final RegistryObject<Item> AEAT = block(SchoolModBlocks.AEAT);
@@ -438,6 +436,10 @@ public class SchoolModItems {
 	public static final RegistryObject<Item> ALOPC_2 = block(SchoolModBlocks.ALOPC_2);
 	public static final RegistryObject<Item> CO_2_GC = block(SchoolModBlocks.CO_2_GC);
 	public static final RegistryObject<Item> CO_2_SWM = block(SchoolModBlocks.CO_2_SWM);
+	public static final RegistryObject<Item> ALOPC_1 = block(SchoolModBlocks.ALOPC_1);
+	public static final RegistryObject<Item> ALOPC_3 = block(SchoolModBlocks.ALOPC_3);
+	public static final RegistryObject<Item> MIPC = block(SchoolModBlocks.MIPC);
+	public static final RegistryObject<Item> TVWW = block(SchoolModBlocks.TVWW);
 
 	// Start of user code block custom items
 	// End of user code block custom items

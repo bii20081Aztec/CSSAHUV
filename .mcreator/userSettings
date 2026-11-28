@@ -4,6 +4,14 @@
   "workspacePanelSortAscending": true,
   "projectBrowserSplitPos": 0,
   "projectBrowserState": {
-    "expandedPaths": []
+    "expandedPaths": [
+      "[, Chinese-style school as well as home]",
+      "[, Chinese-style school as well as home, Source (Gradle)]",
+      "[, Chinese-style school as well as home, Source (Gradle), E:\\MCR\\GTY\\src\\main\\java\\net]",
+      "[, Chinese-style school as well as home, Source (Gradle), E:\\MCR\\GTY\\src\\main\\java\\net, E:\\MCR\\GTY\\src\\main\\java\\net\\xbtstudio]",
+      "[, Chinese-style school as well as home, Source (Gradle), E:\\MCR\\GTY\\src\\main\\java\\net, E:\\MCR\\GTY\\src\\main\\java\\net\\xbtstudio, E:\\MCR\\GTY\\src\\main\\java\\net\\xbtstudio\\school]",
+      "[, Chinese-style school as well as home, Source (Gradle), E:\\MCR\\GTY\\src\\main\\java\\net, E:\\MCR\\GTY\\src\\main\\java\\net\\xbtstudio, E:\\MCR\\GTY\\src\\main\\java\\net\\xbtstudio\\school, E:\\MCR\\GTY\\src\\main\\java\\net\\xbtstudio\\school\\block]",
+      "[, Chinese-style school as well as home, Resources (Gradle)]"
+    ]
   }
 }

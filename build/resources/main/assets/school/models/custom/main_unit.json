@@ -74,6 +74,20 @@
       }
     }
   ],
+  "display": {
+    "gui": {
+      "rotation": [
+        38,
+        29,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
   "groups": [
     {
       "name": "group",

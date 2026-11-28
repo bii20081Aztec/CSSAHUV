@@ -1,0 +1,18 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "qscf",
+        "1": "all-in-one_desktop_computer"
+      },
+      "name": "default"
+    },
+    "pc2": {
+      "map": {
+        "0": "ctyh",
+        "1": "all-in-one_desktop_computer"
+      },
+      "name": "pc2"
+    }
+  }
+}

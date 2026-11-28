@@ -57,6 +57,7 @@ import net.xbtstudio.school.block.TandempedaltrainerBlock;
 import net.xbtstudio.school.block.TallWallCornerBlock;
 import net.xbtstudio.school.block.TallWallBlock;
 import net.xbtstudio.school.block.TabletennistableBlock;
+import net.xbtstudio.school.block.TVWWBlock;
 import net.xbtstudio.school.block.TVDVBBlock;
 import net.xbtstudio.school.block.TVBlock;
 import net.xbtstudio.school.block.TOSAOBlock;
@@ -216,6 +217,7 @@ import net.xbtstudio.school.block.Minigreenvintageglasswindows1Block;
 import net.xbtstudio.school.block.MarbletilesBlock;
 import net.xbtstudio.school.block.MainUnitBlock;
 import net.xbtstudio.school.block.MLEBlock;
+import net.xbtstudio.school.block.MIPCBlock;
 import net.xbtstudio.school.block.LoudspeakerBlock;
 import net.xbtstudio.school.block.LightcatsettopboxBlock;
 import net.xbtstudio.school.block.LhotCA6140lBlock;
@@ -379,7 +381,9 @@ import net.xbtstudio.school.block.Antitheftnets2X1Block;
 import net.xbtstudio.school.block.Antitheftnets1X2Block;
 import net.xbtstudio.school.block.Antitheftnets1X1Block;
 import net.xbtstudio.school.block.AlopcBlock;
+import net.xbtstudio.school.block.Alopc3Block;
 import net.xbtstudio.school.block.Alopc2Block;
+import net.xbtstudio.school.block.Alopc1Block;
 import net.xbtstudio.school.block.AlcoholLampBlock;
 import net.xbtstudio.school.block.AeatBlock;
 import net.xbtstudio.school.block.ActiveopticalaccessdevicesBlock;
@@ -788,6 +792,10 @@ public class SchoolModBlocks {
 	public static final RegistryObject<Block> ALOPC_2 = REGISTRY.register("alopc_2", () -> new Alopc2Block());
 	public static final RegistryObject<Block> CO_2_GC = REGISTRY.register("co_2_gc", () -> new CO2GCBlock());
 	public static final RegistryObject<Block> CO_2_SWM = REGISTRY.register("co_2_swm", () -> new CO2SWMBlock());
+	public static final RegistryObject<Block> ALOPC_1 = REGISTRY.register("alopc_1", () -> new Alopc1Block());
+	public static final RegistryObject<Block> ALOPC_3 = REGISTRY.register("alopc_3", () -> new Alopc3Block());
+	public static final RegistryObject<Block> MIPC = REGISTRY.register("mipc", () -> new MIPCBlock());
+	public static final RegistryObject<Block> TVWW = REGISTRY.register("tvww", () -> new TVWWBlock());
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

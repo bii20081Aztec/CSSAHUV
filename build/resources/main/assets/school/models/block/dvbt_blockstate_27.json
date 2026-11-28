@@ -1,0 +1,10 @@
+{
+  "parent": "school:custom/tvww",
+  "textures": {
+    "all": "school:block/black_concrete",
+    "particle": "school:block/di_mian_dian_shi_zi_dong_sou_suo_",
+    "1": "school:block/atvb",
+    "2": "school:block/frame_360p_055"
+  },
+  "render_type": "solid"
+}
